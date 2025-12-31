@@ -1,0 +1,35 @@
+C:\Users\Dang Truong\source\repos\BtlApi\BLL_\obj\Debug\net6.0\BLL_.csproj.AssemblyReference.cache
+C:\Users\Dang Truong\source\repos\BtlApi\BLL_\obj\Debug\net6.0\BLL_.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dang Truong\source\repos\BtlApi\BLL_\obj\Debug\net6.0\BLL_.AssemblyInfoInputs.cache
+C:\Users\Dang Truong\source\repos\BtlApi\BLL_\obj\Debug\net6.0\BLL_.AssemblyInfo.cs
+C:\Users\Dang Truong\source\repos\BtlApi\BLL_\obj\Debug\net6.0\BLL_.csproj.CoreCompileInputs.cache
+C:\Users\Dang Truong\source\repos\BtlApi\BLL_\obj\Debug\net6.0\BLL_.sourcelink.json
+C:\Users\Dang Truong\source\repos\BtlApi\BLL_\bin\Debug\net6.0\BLL_.deps.json
+C:\Users\Dang Truong\source\repos\BtlApi\BLL_\bin\Debug\net6.0\BLL_.dll
+C:\Users\Dang Truong\source\repos\BtlApi\BLL_\bin\Debug\net6.0\BLL_.pdb
+C:\Users\Dang Truong\source\repos\BtlApi\BLL_\bin\Debug\net6.0\DAL_.dll
+C:\Users\Dang Truong\source\repos\BtlApi\BLL_\bin\Debug\net6.0\Model_.dll
+C:\Users\Dang Truong\source\repos\BtlApi\BLL_\bin\Debug\net6.0\DAL_.pdb
+C:\Users\Dang Truong\source\repos\BtlApi\BLL_\bin\Debug\net6.0\Model_.pdb
+C:\Users\Dang Truong\source\repos\BtlApi\BLL_\obj\Debug\net6.0\BLL_.csproj.Up2Date
+C:\Users\Dang Truong\source\repos\BtlApi\BLL_\obj\Debug\net6.0\BLL_.dll
+C:\Users\Dang Truong\source\repos\BtlApi\BLL_\obj\Debug\net6.0\refint\BLL_.dll
+C:\Users\Dang Truong\source\repos\BtlApi\BLL_\obj\Debug\net6.0\BLL_.pdb
+C:\Users\Dang Truong\source\repos\BtlApi\BLL_\obj\Debug\net6.0\ref\BLL_.dll
+C:\Users\quan0\Downloads\btlapi-main\BLL_\bin\Debug\net6.0\BLL_.deps.json
+C:\Users\quan0\Downloads\btlapi-main\BLL_\bin\Debug\net6.0\BLL_.dll
+C:\Users\quan0\Downloads\btlapi-main\BLL_\bin\Debug\net6.0\BLL_.pdb
+C:\Users\quan0\Downloads\btlapi-main\BLL_\bin\Debug\net6.0\DAL_.dll
+C:\Users\quan0\Downloads\btlapi-main\BLL_\bin\Debug\net6.0\Model_.dll
+C:\Users\quan0\Downloads\btlapi-main\BLL_\bin\Debug\net6.0\DAL_.pdb
+C:\Users\quan0\Downloads\btlapi-main\BLL_\bin\Debug\net6.0\Model_.pdb
+C:\Users\quan0\Downloads\btlapi-main\BLL_\obj\Debug\net6.0\BLL_.csproj.AssemblyReference.cache
+C:\Users\quan0\Downloads\btlapi-main\BLL_\obj\Debug\net6.0\BLL_.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\quan0\Downloads\btlapi-main\BLL_\obj\Debug\net6.0\BLL_.AssemblyInfoInputs.cache
+C:\Users\quan0\Downloads\btlapi-main\BLL_\obj\Debug\net6.0\BLL_.AssemblyInfo.cs
+C:\Users\quan0\Downloads\btlapi-main\BLL_\obj\Debug\net6.0\BLL_.csproj.CoreCompileInputs.cache
+C:\Users\quan0\Downloads\btlapi-main\BLL_\obj\Debug\net6.0\BLL_.csproj.Up2Date
+C:\Users\quan0\Downloads\btlapi-main\BLL_\obj\Debug\net6.0\BLL_.dll
+C:\Users\quan0\Downloads\btlapi-main\BLL_\obj\Debug\net6.0\refint\BLL_.dll
+C:\Users\quan0\Downloads\btlapi-main\BLL_\obj\Debug\net6.0\BLL_.pdb
+C:\Users\quan0\Downloads\btlapi-main\BLL_\obj\Debug\net6.0\ref\BLL_.dll

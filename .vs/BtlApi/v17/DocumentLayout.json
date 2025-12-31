@@ -1,0 +1,222 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\quan0\\Downloads\\btlapi-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{58411091-0A1B-4CE8-B40D-3AAECED28D8A}|Model_\\Model_.csproj|c:\\users\\quan0\\downloads\\btlapi-main\\model_\\nguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58411091-0A1B-4CE8-B40D-3AAECED28D8A}|Model_\\Model_.csproj|solutionrelative:model_\\nguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{495D482A-FCE3-4D36-87D6-BCE71FB83DC7}|btlapi\\APIAdmin.csproj|c:\\users\\quan0\\downloads\\btlapi-main\\btlapi\\controllers\\hocphancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{495D482A-FCE3-4D36-87D6-BCE71FB83DC7}|btlapi\\APIAdmin.csproj|solutionrelative:btlapi\\controllers\\hocphancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FC98040-03A6-4732-83F4-954FADD7FB57}|DAL_\\DAL_.csproj|c:\\users\\quan0\\downloads\\btlapi-main\\dal_\\lophocdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FC98040-03A6-4732-83F4-954FADD7FB57}|DAL_\\DAL_.csproj|solutionrelative:dal_\\lophocdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FC98040-03A6-4732-83F4-954FADD7FB57}|DAL_\\DAL_.csproj|c:\\users\\quan0\\downloads\\btlapi-main\\dal_\\khoadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FC98040-03A6-4732-83F4-954FADD7FB57}|DAL_\\DAL_.csproj|solutionrelative:dal_\\khoadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FC98040-03A6-4732-83F4-954FADD7FB57}|DAL_\\DAL_.csproj|c:\\users\\quan0\\downloads\\btlapi-main\\dal_\\interface\\ikhoarepostiry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FC98040-03A6-4732-83F4-954FADD7FB57}|DAL_\\DAL_.csproj|solutionrelative:dal_\\interface\\ikhoarepostiry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FC98040-03A6-4732-83F4-954FADD7FB57}|DAL_\\DAL_.csproj|c:\\users\\quan0\\downloads\\btlapi-main\\dal_\\interface\\iclasslh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FC98040-03A6-4732-83F4-954FADD7FB57}|DAL_\\DAL_.csproj|solutionrelative:dal_\\interface\\iclasslh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{495D482A-FCE3-4D36-87D6-BCE71FB83DC7}|btlapi\\APIAdmin.csproj|c:\\users\\quan0\\downloads\\btlapi-main\\btlapi\\controllers\\khoacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{495D482A-FCE3-4D36-87D6-BCE71FB83DC7}|btlapi\\APIAdmin.csproj|solutionrelative:btlapi\\controllers\\khoacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FC98040-03A6-4732-83F4-954FADD7FB57}|DAL_\\DAL_.csproj|c:\\users\\quan0\\downloads\\btlapi-main\\dal_\\helper\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FC98040-03A6-4732-83F4-954FADD7FB57}|DAL_\\DAL_.csproj|solutionrelative:dal_\\helper\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{495D482A-FCE3-4D36-87D6-BCE71FB83DC7}|btlapi\\APIAdmin.csproj|c:\\users\\quan0\\downloads\\btlapi-main\\btlapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{495D482A-FCE3-4D36-87D6-BCE71FB83DC7}|btlapi\\APIAdmin.csproj|solutionrelative:btlapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF92737-EEBA-45E5-804B-7E5FD71C86D0}|BLL_\\BLL_.csproj|c:\\users\\quan0\\downloads\\btlapi-main\\bll_\\hocphanbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF92737-EEBA-45E5-804B-7E5FD71C86D0}|BLL_\\BLL_.csproj|solutionrelative:bll_\\hocphanbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFF92737-EEBA-45E5-804B-7E5FD71C86D0}|BLL_\\BLL_.csproj|c:\\users\\quan0\\downloads\\btlapi-main\\bll_\\bllkhoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFF92737-EEBA-45E5-804B-7E5FD71C86D0}|BLL_\\BLL_.csproj|solutionrelative:bll_\\bllkhoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\quan0\\.nuget\\packages\\microsoft.extensions.configuration.fileextensions\\10.0.0\\buildTransitive\\netcoreapp2.0\\Microsoft.Extensions.Configuration.FileExtensions.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NguoiDung.cs",
+              "DocumentMoniker": "C:\\Users\\quan0\\Downloads\\btlapi-main\\Model_\\NguoiDung.cs",
+              "RelativeDocumentMoniker": "Model_\\NguoiDung.cs",
+              "ToolTip": "C:\\Users\\quan0\\Downloads\\btlapi-main\\Model_\\NguoiDung.cs",
+              "RelativeToolTip": "Model_\\NguoiDung.cs",
+              "ViewState": "AgIAABAAAADAzMzMzMwiwBgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T02:16:33.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HocPhanController.cs",
+              "DocumentMoniker": "C:\\Users\\quan0\\Downloads\\btlapi-main\\BtlApi\\Controllers\\HocPhanController.cs",
+              "RelativeDocumentMoniker": "BtlApi\\Controllers\\HocPhanController.cs",
+              "ToolTip": "C:\\Users\\quan0\\Downloads\\btlapi-main\\BtlApi\\Controllers\\HocPhanController.cs",
+              "RelativeToolTip": "BtlApi\\Controllers\\HocPhanController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T07:27:09.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "KhoaDAL.cs",
+              "DocumentMoniker": "C:\\Users\\quan0\\Downloads\\btlapi-main\\DAL_\\KhoaDAL.cs",
+              "RelativeDocumentMoniker": "DAL_\\KhoaDAL.cs",
+              "ToolTip": "C:\\Users\\quan0\\Downloads\\btlapi-main\\DAL_\\KhoaDAL.cs",
+              "RelativeToolTip": "DAL_\\KhoaDAL.cs",
+              "ViewState": "AgIAAAwAAABAmZmZmZkVwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T07:36:28.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LopHocDAL.cs",
+              "DocumentMoniker": "C:\\Users\\quan0\\Downloads\\btlapi-main\\DAL_\\LopHocDAL.cs",
+              "RelativeDocumentMoniker": "DAL_\\LopHocDAL.cs",
+              "ToolTip": "C:\\Users\\quan0\\Downloads\\btlapi-main\\DAL_\\LopHocDAL.cs",
+              "RelativeToolTip": "DAL_\\LopHocDAL.cs",
+              "ViewState": "AgIAABEAAACAmZmZmZkdwBgAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T06:28:36.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\quan0\\Downloads\\btlapi-main\\BtlApi\\Program.cs",
+              "RelativeDocumentMoniker": "BtlApi\\Program.cs",
+              "ToolTip": "C:\\Users\\quan0\\Downloads\\btlapi-main\\BtlApi\\Program.cs",
+              "RelativeToolTip": "BtlApi\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAwwBIAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T07:29:29.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "KhoaController.cs",
+              "DocumentMoniker": "C:\\Users\\quan0\\Downloads\\btlapi-main\\BtlApi\\Controllers\\KhoaController.cs",
+              "RelativeDocumentMoniker": "BtlApi\\Controllers\\KhoaController.cs",
+              "ToolTip": "C:\\Users\\quan0\\Downloads\\btlapi-main\\BtlApi\\Controllers\\KhoaController.cs",
+              "RelativeToolTip": "BtlApi\\Controllers\\KhoaController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAzwBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T07:44:07.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HocPhanBLL.cs",
+              "DocumentMoniker": "C:\\Users\\quan0\\Downloads\\btlapi-main\\BLL_\\HocPhanBLL.cs",
+              "RelativeDocumentMoniker": "BLL_\\HocPhanBLL.cs",
+              "ToolTip": "C:\\Users\\quan0\\Downloads\\btlapi-main\\BLL_\\HocPhanBLL.cs",
+              "RelativeToolTip": "BLL_\\HocPhanBLL.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAqwBIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T07:19:25.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BLLKhoa.cs",
+              "DocumentMoniker": "C:\\Users\\quan0\\Downloads\\btlapi-main\\BLL_\\BLLKhoa.cs",
+              "RelativeDocumentMoniker": "BLL_\\BLLKhoa.cs",
+              "ToolTip": "C:\\Users\\quan0\\Downloads\\btlapi-main\\BLL_\\BLLKhoa.cs",
+              "RelativeToolTip": "BLL_\\BLLKhoa.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T07:36:44.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IClassLH.cs",
+              "DocumentMoniker": "C:\\Users\\quan0\\Downloads\\btlapi-main\\DAL_\\interface\\IClassLH.cs",
+              "RelativeDocumentMoniker": "DAL_\\interface\\IClassLH.cs",
+              "ToolTip": "C:\\Users\\quan0\\Downloads\\btlapi-main\\DAL_\\interface\\IClassLH.cs",
+              "RelativeToolTip": "DAL_\\interface\\IClassLH.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T06:25:36.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IKhoaRepostiry.cs",
+              "DocumentMoniker": "C:\\Users\\quan0\\Downloads\\btlapi-main\\DAL_\\interface\\IKhoaRepostiry.cs",
+              "RelativeDocumentMoniker": "DAL_\\interface\\IKhoaRepostiry.cs",
+              "ToolTip": "C:\\Users\\quan0\\Downloads\\btlapi-main\\DAL_\\interface\\IKhoaRepostiry.cs",
+              "RelativeToolTip": "DAL_\\interface\\IKhoaRepostiry.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T06:26:11.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\quan0\\Downloads\\btlapi-main\\DAL_\\helper\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "DAL_\\helper\\DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\quan0\\Downloads\\btlapi-main\\DAL_\\helper\\DatabaseHelper.cs",
+              "RelativeToolTip": "DAL_\\helper\\DatabaseHelper.cs",
+              "ViewState": "AgIAALkAAAAA/v////8TwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T07:49:43.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Microsoft.Extensions.Configuration.FileExtensions.targets",
+              "DocumentMoniker": "C:\\Users\\quan0\\.nuget\\packages\\microsoft.extensions.configuration.fileextensions\\10.0.0\\buildTransitive\\netcoreapp2.0\\Microsoft.Extensions.Configuration.FileExtensions.targets",
+              "RelativeDocumentMoniker": "..\\..\\.nuget\\packages\\microsoft.extensions.configuration.fileextensions\\10.0.0\\buildTransitive\\netcoreapp2.0\\Microsoft.Extensions.Configuration.FileExtensions.targets",
+              "ToolTip": "C:\\Users\\quan0\\.nuget\\packages\\microsoft.extensions.configuration.fileextensions\\10.0.0\\buildTransitive\\netcoreapp2.0\\Microsoft.Extensions.Configuration.FileExtensions.targets",
+              "RelativeToolTip": "..\\..\\.nuget\\packages\\microsoft.extensions.configuration.fileextensions\\10.0.0\\buildTransitive\\netcoreapp2.0\\Microsoft.Extensions.Configuration.FileExtensions.targets",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-12-30T07:29:32.271Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
